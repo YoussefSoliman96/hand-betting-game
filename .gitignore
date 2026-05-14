@@ -1,0 +1,248 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Production builds
+.next/
+out/
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.development.local
+.env.production
+.env.production.local
+.env.test
+.env.test.local
+.env.local.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# yarn v2
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Firebase
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+functions/node_modules/
+functions/lib/
+functions/.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Prisma
+prisma/migrations/
+prisma/dev.db*
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Debug files
+debug.json
+debug.log
+*.debug.log
+conversation-logs/
+test-data/
+
+# Security and sensitive files
+*.key
+*.pem
+*.p12
+*.pfx
+.secrets/
+secrets.json
+service-account-key.json
+google-services.json
+GoogleService-Info.plist
+
+# API keys and tokens
+.env.*.local
+.env.secrets
+api-keys.json
+tokens.json
+
+# Build tools and bundlers
+.turbo/
+.swc/
+.parcel-cache/
+.webpack/
+.rollup.cache/
+
+# Testing
+coverage/
+.nyc_output/
+junit.xml
+test-results/
+playwright-report/
+test-results.xml
+
+# Storybook
+storybook-static/
+.storybook/build/
+
+# Vercel
+.vercel/
+.vercel
+
+# Netlify
+.netlify/
+
+# Sentry
+.sentryclirc
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+.docker/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Kubernetes
+*.kubeconfig
+
+# Local development
+.local/
+local/
+dev/
+development/
+
+# Backup files
+*.backup
+*.bak
+*.orig
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Lock files (keep package-lock.json and pnpm-lock.yaml)
+# yarn.lock (uncomment if using npm or pnpm exclusively)
+
+# Generated files
+generated/
+auto-generated/
+.generated/
+
+# Monitoring and analytics
+.sentry-native-metro/
+.flipper/
+
+# Mobile development
+ios/
+android/
+.expo/
+.expo-shared/
+
+# AI and ML
+*.model
+*.weights
+.ml/
+
+# Performance monitoring
+.lighthouse/
+bundle-analyzer/
+
+# Documentation builds
+docs/build/
+.docusaurus/
+
+# Miscellaneous
+*.tsbuildinfo
+.eslintcache
+.stylelintcache
+.sass-cache/
+connect.lock
+typings/
