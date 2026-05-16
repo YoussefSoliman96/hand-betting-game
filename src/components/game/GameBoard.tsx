@@ -9,8 +9,8 @@ import { Hand } from '@root/lib/gameEngine';
 export function GameBoard({ onExit, onGameOver }: { onExit: () => void, onGameOver: (score: number, reason: string) => void }) {
   const game = useGame();
   
-  // To show brief loading/drawing states
-  const [isDrawing, setIsDrawing] = useState(false);
+  // To show brief loading/drawing states, track which direction was clicked
+  const [drawingDirection, setDrawingDirection] = useState<'higher' | 'lower' | null>(null);
 
   // Sync game over state with parent
   if (game.gameState === 'gameover' && game.gameOverReason) {
@@ -24,11 +24,11 @@ export function GameBoard({ onExit, onGameOver }: { onExit: () => void, onGameOv
   }
 
   const handleBet = (direction: 'higher' | 'lower') => {
-    setIsDrawing(true);
+    setDrawingDirection(direction);
     // Add small delay for visual drawing effect
     setTimeout(() => {
       game.placeBet(direction);
-      setIsDrawing(false);
+      setDrawingDirection(null);
     }, 600);
   };
 
@@ -94,8 +94,9 @@ export function GameBoard({ onExit, onGameOver }: { onExit: () => void, onGameOv
             variant="shadow"
             className="w-40 font-bold text-lg"
             onClick={() => handleBet('lower')}
-            isLoading={isDrawing}
-            startContent={!isDrawing && <ArrowDownCircle />}
+            isLoading={drawingDirection === 'lower'}
+            isDisabled={drawingDirection === 'higher'}
+            startContent={drawingDirection !== 'lower' && <ArrowDownCircle />}
           >
             Bet Lower
           </Button>
@@ -105,8 +106,9 @@ export function GameBoard({ onExit, onGameOver }: { onExit: () => void, onGameOv
             variant="shadow"
             className="w-40 font-bold text-lg"
             onClick={() => handleBet('higher')}
-            isLoading={isDrawing}
-            startContent={!isDrawing && <ArrowUpCircle />}
+            isLoading={drawingDirection === 'higher'}
+            isDisabled={drawingDirection === 'lower'}
+            startContent={drawingDirection !== 'higher' && <ArrowUpCircle />}
           >
             Bet Higher
           </Button>
