@@ -117,15 +117,29 @@ export function GameBoard({ onExit, onGameOver }: { onExit: () => void, onGameOv
 
       {/* History Sidebar */}
       <div className="w-full md:w-80 flex flex-col gap-4 h-[450px] md:h-auto">
-        <Button 
-          variant="flat" 
-          color="default" 
-          startContent={<LogOut className="w-4 h-4" />}
-          className="w-full font-bold bg-white dark:bg-slate-800 shadow-sm"
-          onPress={onExit}
-        >
-          Exit to Menu
-        </Button>
+        <div className="flex gap-2">
+          <Button 
+            variant="flat" 
+            color="default" 
+            startContent={<LogOut className="w-4 h-4" />}
+            className="flex-1 font-bold bg-white dark:bg-slate-800 shadow-sm"
+            onPress={onExit}
+          >
+            Exit to Menu
+          </Button>
+
+          {/* Hidden debug button for easily ending a round */}
+          <Button
+            isIconOnly
+            variant="flat"
+            color="danger"
+            className="bg-white dark:bg-slate-800 shadow-sm"
+            onPress={game.debugEndGame}
+            title="Force Game Over (Debug)"
+          >
+            X
+          </Button>
+        </div>
 
         <div className="flex-1 bg-white/50 dark:bg-slate-900/50 backdrop-blur rounded-3xl p-6 shadow-xl border border-gray-100 dark:border-slate-800 overflow-hidden flex flex-col">
           <h3 className="font-bold text-gray-700 dark:text-gray-300 mb-4 flex items-center gap-2">

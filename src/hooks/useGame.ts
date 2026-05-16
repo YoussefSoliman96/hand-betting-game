@@ -143,6 +143,10 @@ export function useGame() {
     gameOverReason,
     startNewGame,
     placeBet,
-    quitGame: () => setGameState('start')
+    quitGame: () => setGameState('start'),
+    debugEndGame: () => {
+      setGameOverReason('Debug: Game Over triggered manually.');
+      setGameState('gameover');
+    }
   };
 }
