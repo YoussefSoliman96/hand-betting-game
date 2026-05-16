@@ -33,7 +33,7 @@ export function GameBoard({ onExit, onGameOver }: { onExit: () => void, onGameOv
   };
 
   return (
-    <div className="w-full max-w-5xl mx-auto flex flex-col md:flex-row gap-6 p-4">
+    <div className="w-full max-w-5xl mx-auto flex flex-col md:flex-row gap-6 p-4 md:h-[600px]">
       {/* Main Play Area */}
       <div className="flex-1 flex flex-col gap-8 bg-white/50 dark:bg-slate-900/50 backdrop-blur rounded-3xl p-6 md:p-10 shadow-xl border border-gray-100 dark:border-slate-800">
         
@@ -114,7 +114,7 @@ export function GameBoard({ onExit, onGameOver }: { onExit: () => void, onGameOv
       </div>
 
       {/* History Sidebar */}
-      <div className="w-full md:w-80 flex flex-col gap-4">
+      <div className="w-full md:w-80 flex flex-col gap-4 h-[450px] md:h-auto">
         <Button 
           variant="flat" 
           color="default" 
